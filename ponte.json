@@ -680,6 +680,216 @@
      "id": "MLB65269789",
      "canal": "grupo_whatsapp",
      "hora": "10:00"
+    },
+    {
+     "id": "MLB20622445",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB20622445",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB20622445",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB22753519",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB22753519",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB22753519",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB24583512",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB24583512",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB24583512",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB25978703",
+     "canal": "grupo_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB25978703",
+     "canal": "telegram",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB25978703",
+     "canal": "canal_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB28067123",
+     "canal": "grupo_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB28067123",
+     "canal": "telegram",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB28067123",
+     "canal": "canal_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB41178086",
+     "canal": "grupo_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB41178086",
+     "canal": "telegram",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB41178086",
+     "canal": "canal_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB43962504",
+     "canal": "grupo_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB43962504",
+     "canal": "telegram",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB43962504",
+     "canal": "canal_whatsapp",
+     "hora": "12:00"
+    },
+    {
+     "id": "MLB48479401",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB48479401",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB48479401",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB55799729",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB55799729",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB55799729",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB63636441",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB63636441",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB63636441",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB17384401",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB16084447",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB7917167",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3054985330",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB22398662",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3782392794",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB22655752",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB24741975",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB24154100",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB31002299",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB33188175",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB47064137",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
     }
    ]
   },
@@ -8839,5 +9049,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-11-29T11:00"
+ "gerado": "2026-11-29T14:05"
 }
