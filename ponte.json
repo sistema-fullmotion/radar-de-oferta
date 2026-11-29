@@ -8718,7 +8718,8 @@
   "Pelo celular do número: fixar a mensagem de regras em cada um dos 4 grupos de seção (se ainda não estiver).",
   "Pixel da Meta no site do Radar de Cupons, com aviso de cookies e página de privacidade nova, e etiqueta só do anúncio (radaranuncio) criada no painel de afiliado (nosso pedido 5; em 27/11 o sócio respondeu que é decisão dos donos). Decidir se entra e em quais páginas.",
   "Pedido 23: um membro comum (o Matheus) conferir no WhatsApp se \"Convidar via link\" aparece nos 5 grupos.",
-  "Raio-x da Black Friday nos grupos: não foi postado em 27/11, porque faltou a aprovação dos donos. Decidir se o resultado da Black Friday (a página do Radar de Cupons se monta em 30/11) vai aos grupos."
+  "Raio-x da Black Friday nos grupos: não foi postado em 27/11, porque faltou a aprovação dos donos. Decidir se o resultado da Black Friday (a página do Radar de Cupons se monta em 30/11) vai aos grupos.",
+  "Conta de afiliado do Mercado Livre: as quedas do canais.json saem com o link de vocês, como sempre. As ofertas da nossa seleção (novidade de 29/11) saem com link gerado no cadastro de afiliado do Fabrício, com uma etiqueta por lugar. O combinado de 20/11 era uma conta só. Os donos decidem se fica assim ou se unifica, e conferem se os grupos, o canal do WhatsApp e o Telegram estão cadastrados como mídia na conta dona de cada link (cláusula 1.3 dos termos do programa)."
  ],
  "grupos_whatsapp": [
   {
@@ -8838,5 +8839,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-11-29T10:42"
+ "gerado": "2026-11-29T11:00"
 }
