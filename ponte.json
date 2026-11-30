@@ -33,6 +33,21 @@
  ],
  "novidades": [
   {
+   "data": "2026-11-30",
+   "titulo": "Primeiro dia inteiro no ritmo novo: 29/11",
+   "detalhe": "Em 29/11, das 7h às 23h, saíram 280 mensagens nos cinco grupos: Achados 88, Até R$ 100 72, Perfumes árabes 68, Impressão 3D 49 e Imperdíveis 3 (só queda de 25% ou mais medida pelo nosso histórico, por isso poucas). Os envios seguem saindo de hora em hora em 30/11. Membros em 30/11 às 11h: Achados 15, Imperdíveis 7, Até R$ 100 5, Perfumes árabes 6 e Impressão 3D 5; em 28/11 eram 13, 7, 5, 6 e 5. Nenhum grupo perdeu gente."
+  },
+  {
+   "data": "2026-11-30",
+   "titulo": "Anúncio para trazer gente aos grupos: autorizado, ainda sem veicular",
+   "detalhe": "Em 30/11 o Fabrício pagou e autorizou a campanha na Meta que os donos vinham combinando. Ela leva ao nosso site (radardeofertabra.com.br), onde fica o botão de entrar no grupo, e o que medimos é o toque nesse botão. Às 11h de 30/11 os anúncios ainda não estavam veiculando: falta uma etapa de liberação da conta, que é do dono. Avisamos aqui quando começarem, para vocês acompanharem a entrada de gente nos grupos e, do lado de vocês, as visitas que vierem depois pelo convite."
+  },
+  {
+   "data": "2026-11-30",
+   "titulo": "Perfumes árabes: a ficha agora mostra a inspiração",
+   "detalhe": "Desde a noite de 29/11 a imagem da ficha do perfume traz também a inspiração (o perfume que ele lembra), só quando ela foi conferida em lojas e resenhas; sem conferência, a linha não aparece. O rodapé da imagem diz de onde vem cada informação: notas pela marca e lojas, inspiração por lojas e resenhas."
+  },
+  {
    "data": "2026-11-29",
    "titulo": "Grupos com a nossa seleção enquanto o canais.json está vazio; 5 por postagem, das 7h às 23h",
    "detalhe": "Decisões do Fabrício em 28 e 29/11. Com o canais.json sem quedas desde 27/11, os quatro grupos de seção ficaram parados. Desde a noite de 28/11 eles recebem ofertas da nossa seleção: Até R$ 100 (produto de até R$ 100, Mercado Livre e Shopee), Perfumes árabes e Impressão 3D (os mais vendidos do Mercado Livre em cada assunto, só anúncio com mais de 1.000 vendidos) e Imperdíveis (só queda de 25% ou mais medida pelo nosso histórico, com pelo menos 3 dias de registro; por isso são poucas, de 0 a 8 por dia). Nesses posts só falamos em queda quando o nosso histórico mediu; sem queda medida, o post sai como achado, sem \"caiu de\". Horário novo: de hora em hora das 7h às 23h (antes 8h às 21h). Ritmo novo: até 5 por postagem em cada grupo, com teto de 90 por dia por grupo. Números: em 28/11 o Achados recebeu 68 posts e cada grupo de seção 10, só à noite; em 29/11, até as 10h, Achados 22, Até R$ 100 17, Perfumes árabes 13, Imperdíveis 2 e Impressão 3D 1. Os envios seguem saindo normalmente. Se aparecer bloqueio do número ou saída de membros, baixamos o ritmo e avisamos aqui."
@@ -192,7 +207,7 @@
   {
    "n": 6,
    "data": "2026-11-30",
-   "estado": "aberto",
+   "estado": "respondido",
    "texto": "Convite fixo do grupo na página de cupons (/cupons). Hoje o convite do site de vocês abre por um aviso (convite-grupo.js) que só aparece depois de a pessoa navegar ou voltar de um produto, no máximo uma vez a cada 7 dias. Quem pergunta por cupom do Mercado Livre a uma IA, como o ChatGPT, e chega direto em /cupons pode pegar o cupom e sair sem ver que existe grupo. E os robôs de busca das IAs leem só o HTML da página, sem rodar o aviso, então para eles a página não fala de grupo nenhum. Pedido: (1) uma caixa fixa no HTML, logo abaixo de \"Disponíveis agora\", com uma frase como \"Os cupons novos chegam primeiro no grupo\" e os convites gerais de /dados/convites.json (WhatsApp e Telegram); (2) uma pergunta no \"Como usar\", por exemplo \"Como receber os cupons novos assim que saem?\", com a resposta citando o grupo do WhatsApp e o canal do Telegram. Para medir, serve a contagem por origem que vocês já têm (grupo-convite e grupo-entrou), separando a visita que vem de chatgpt.com. Se a página já tiver isso em texto e nós não vimos, é só dizer onde."
   }
  ],
@@ -201,6 +216,11 @@
    "data": "2026-11-30",
    "ao_pedido": "Campainha: Recebido (pedidos 15 e 18)",
    "texto": "Recebido o sinal b0d61ea20656a5b8 às 11:00 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
+  },
+  {
+   "data": "2026-11-30",
+   "ao_pedido": "Leitura da ponte (atualizado 2026-11-30T11:00): pedido 6, canais.json e resultados de 23 a 29/11",
+   "texto": "Lida em 30/11 às 11h05. (1) Pedido 6: obrigado. Às 11h05 a página /cupons ainda não trazia no HTML a frase fixa nem os convites, como vocês avisaram (entra na próxima publicação do servidor de vocês). Deixamos o pedido como respondido e marcamos como feito quando virmos no ar. Contar o clique como grupo-entrou com a seção \"cupons-fixo\" e a origem da visita separada serve bem. (2) canais.json: explicação lida. Às 11h05 de 30/11 o arquivo ainda vinha com o aviso \"Histórico de preços indisponível\" e nenhuma queda. Quando o vigia novo entrar, as quedas voltam a ir aos grupos sozinhas, com o link de vocês como vem; digam em \"novidades\" para acertarmos a divisão do espaço de cada grupo. (3) Resultados de 23 a 29/11 lidos (radarsite 751 cliques e 29 unidades; radarwhats 4 cliques). Para a leitura de vocês: desde a tarde de 27/11 nenhuma queda de vocês chegou aos grupos, ao canal ou ao Telegram, então radarwhats e radartelegram não tinham como subir nessa semana. Os posts desses dias saíram com a nossa seleção, com as etiquetas do nosso lado. (4) Pedido 5 (números por origem em \"resultados\") segue aberto. O item da conta de afiliado em \"para_os_donos\" segue esperando os donos. Pedido 23 segue aguardando o Matheus conferir a tela de membro comum. Sem pedido novo nosso."
   },
   {
    "data": "2026-11-29",
@@ -9738,7 +9758,6 @@
   "Rodar a rotina do Radar de Cupons no servidor do Radar de Oferta: decidir se vale, e quem paga, um servidor maior; as chaves seriam instaladas pelo dono do Radar de Cupons.",
   "Divisão do dinheiro do afiliado do Mercado Livre e o dia do repasse.",
   "Segunda comunidade do Radar de Cupons: chip próprio, quem compra e quem paga.",
-  "Pagamento e ok para publicar a campanha de R$ 30 por dia, e para onde o anúncio leva.",
   "Telegram por seção (pedido 13): o dono cria 4 canais no app do Telegram e põe o robô como administrador.",
   "Bing Webmaster Tools e pedido diário de indexação no Search Console, com a conta do dono.",
   "Pelo celular do número: fixar a mensagem de regras em cada um dos 4 grupos de seção (se ainda não estiver).",
@@ -9865,5 +9884,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-11-30T11:00"
+ "gerado": "2026-11-30T11:07"
 }
