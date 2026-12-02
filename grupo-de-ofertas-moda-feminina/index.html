@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://radardeofertabra.com.br/#org", "name": "Radar de Oferta", "url": "https://radardeofertabra.com.br/", "logo": "https://radardeofertabra.com.br/img/avisos.webp"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://radardeofertabra.com.br/#site", "name": "Radar de Oferta", "url": "https://radardeofertabra.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://radardeofertabra.com.br/#org"}, "potentialAction": {"@type": "SearchAction", "target": "https://radardeofertabra.com.br/?q={busca}", "query-input": "required name=busca"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Grupo de ofertas de roupas femininas no WhatsApp", "url": "https://radardeofertabra.com.br/grupo-de-ofertas-moda-feminina/", "description": "Ofertas de roupas femininas, conjuntos, vestidos e moda fitness da Shopee e do Mercado Livre, só com nota e vendas que sustentam a compra.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://radardeofertabra.com.br/#site"}, "dateModified": "2026-11-24"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Grupo de ofertas de roupas femininas no WhatsApp", "url": "https://radardeofertabra.com.br/grupo-de-ofertas-moda-feminina/", "description": "Ofertas de roupas femininas, conjuntos, vestidos e moda fitness da Shopee e do Mercado Livre, só com nota e vendas que sustentam a compra.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://radardeofertabra.com.br/#site"}, "dateModified": "2026-12-02"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Radar de Oferta", "item": "https://radardeofertabra.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Grupo de ofertas de roupas femininas no WhatsApp", "item": "https://radardeofertabra.com.br/grupo-de-ofertas-moda-feminina/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quem posta no grupo?", "acceptedAnswer": {"@type": "Answer", "text": "Só a administração. Ninguém manda corrente, figurinha ou propaganda de terceiros."}}, {"@type": "Question", "name": "Quantas ofertas chegam por dia?", "acceptedAnswer": {"@type": "Answer", "text": "Até 90 por dia, de todos os assuntos, entre o fim da manhã e a noite."}}, {"@type": "Question", "name": "Entrei agora. Dá para ver as ofertas que já saíram?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Elas ficam aqui na vitrine do site, com busca, e no canal do WhatsApp, onde fica tudo o que já foi postado."}}, {"@type": "Question", "name": "De quais lojas são as ofertas?", "acceptedAnswer": {"@type": "Answer", "text": "Shopee e Mercado Livre. Cada oferta vem com foto, preço e o link direto do produto."}}, {"@type": "Question", "name": "Entrar custa alguma coisa?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Você entra pelo convite e sai quando quiser. Os links são de afiliado: a loja nos paga uma comissão e o seu preço é o mesmo."}}, {"@type": "Question", "name": "Como o Radar escolhe as ofertas?", "acceptedAnswer": {"@type": "Answer", "text": "O Radar acompanha o preço de milhares de produtos todos os dias e guarda o histórico. Uma oferta só vai para o grupo quando o preço caiu de verdade em relação ao que medimos ou quando a nota e as vendas sustentam a compra. O \"de\" inflado que a loja mostra não é usado."}}]}</script>
 <style>
@@ -418,6 +418,28 @@ if (PIXEL_ID) {
   t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', PIXEL_ID); fbq('track', 'PageView');
 }
+/* 02/12/2026: 77% dos toques em "entrar no grupo" saem do navegador de dentro do Instagram/Facebook, onde o link
+   do convite nao chama o WhatsApp: abre uma pagina do WhatsApp e a pessoa tem de tocar de novo (17 pessoas tocaram
+   em dois dias e o grupo cresceu 3). Ali o proprio toque chama o aplicativo; se em 2,5 s a pagina continuar na
+   frente, segue pelo link de sempre. Fora desses apps nada muda. */
+var NO_APP = /Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS/.test(navigator.userAgent || "");
+function viaDoGrupo(a) {
+  return NO_APP && /chat\.whatsapp\.com\/(?:invite\/)?[A-Za-z0-9]{16,}/.test(a.href || "") ? "app" : "link";
+}
+function abrirGrupo(a, ev) {
+  var m = /chat\.whatsapp\.com\/(?:invite\/)?([A-Za-z0-9]{16,})/.exec(a.href || "");
+  if (!NO_APP || !m) return "link";
+  ev.preventDefault();
+  var saiu = false;
+  function viu() { if (document.visibilityState === "hidden") saiu = true; }
+  document.addEventListener("visibilitychange", viu);
+  window.location.href = "whatsapp://chat/?code=" + m[1];
+  setTimeout(function () {
+    document.removeEventListener("visibilitychange", viu);
+    if (!saiu && document.visibilityState === "visible") window.location.href = a.href;
+  }, 2500);
+  return "app";
+}
 (function () {
   var raiz = document.body.getAttribute("data-raiz") || "";
   var fixo = document.body.getAttribute("data-assunto") || "";
@@ -434,7 +456,8 @@ if (PIXEL_ID) {
     var h = a.href;
     if (h.indexOf("chat.whatsapp.com") > -1) {
       var g = a.getAttribute("data-grupo") || "grupo";
-      medir("generate_lead", {lead_source: "grupo_whatsapp", grupo: g, pagina: location.pathname}, "Lead", {content_name: g});
+      medir("generate_lead", {lead_source: "grupo_whatsapp", grupo: g, pagina: location.pathname, via: viaDoGrupo(a)}, "Lead", {content_name: g});
+      abrirGrupo(a, ev);
     } else if (h.indexOf("whatsapp.com/channel") > -1 || h.indexOf("t.me/") > -1) {
       var c = h.indexOf("t.me/") > -1 ? "telegram" : "canal_whatsapp";
       medir("entrar_canal", {canal: c, pagina: location.pathname}, "Contact", {content_name: c});
@@ -607,4 +630,4 @@ if (PIXEL_ID) {
     $$(".adesivo").forEach(function (a) { a.hidden = true; });
   });
 })();
-</script><script src="../funil.js?v=2026-11-24" defer></script></body></html>
+</script><script src="../funil.js?v=2026-12-02" defer></script></body></html>

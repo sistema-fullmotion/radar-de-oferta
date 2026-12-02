@@ -434,6 +434,28 @@ if (PIXEL_ID) {
   t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', PIXEL_ID); fbq('track', 'PageView');
 }
+/* 02/12/2026: 77% dos toques em "entrar no grupo" saem do navegador de dentro do Instagram/Facebook, onde o link
+   do convite nao chama o WhatsApp: abre uma pagina do WhatsApp e a pessoa tem de tocar de novo (17 pessoas tocaram
+   em dois dias e o grupo cresceu 3). Ali o proprio toque chama o aplicativo; se em 2,5 s a pagina continuar na
+   frente, segue pelo link de sempre. Fora desses apps nada muda. */
+var NO_APP = /Instagram|FBAN|FBAV|FB_IAB|FB4A|FBIOS/.test(navigator.userAgent || "");
+function viaDoGrupo(a) {
+  return NO_APP && /chat\.whatsapp\.com\/(?:invite\/)?[A-Za-z0-9]{16,}/.test(a.href || "") ? "app" : "link";
+}
+function abrirGrupo(a, ev) {
+  var m = /chat\.whatsapp\.com\/(?:invite\/)?([A-Za-z0-9]{16,})/.exec(a.href || "");
+  if (!NO_APP || !m) return "link";
+  ev.preventDefault();
+  var saiu = false;
+  function viu() { if (document.visibilityState === "hidden") saiu = true; }
+  document.addEventListener("visibilitychange", viu);
+  window.location.href = "whatsapp://chat/?code=" + m[1];
+  setTimeout(function () {
+    document.removeEventListener("visibilitychange", viu);
+    if (!saiu && document.visibilityState === "visible") window.location.href = a.href;
+  }, 2500);
+  return "app";
+}
 (function () {
   var raiz = document.body.getAttribute("data-raiz") || "";
   var fixo = document.body.getAttribute("data-assunto") || "";
@@ -450,7 +472,8 @@ if (PIXEL_ID) {
     var h = a.href;
     if (h.indexOf("chat.whatsapp.com") > -1) {
       var g = a.getAttribute("data-grupo") || "grupo";
-      medir("generate_lead", {lead_source: "grupo_whatsapp", grupo: g, pagina: location.pathname}, "Lead", {content_name: g});
+      medir("generate_lead", {lead_source: "grupo_whatsapp", grupo: g, pagina: location.pathname, via: viaDoGrupo(a)}, "Lead", {content_name: g});
+      abrirGrupo(a, ev);
     } else if (h.indexOf("whatsapp.com/channel") > -1 || h.indexOf("t.me/") > -1) {
       var c = h.indexOf("t.me/") > -1 ? "telegram" : "canal_whatsapp";
       medir("entrar_canal", {canal: c, pagina: location.pathname}, "Contact", {content_name: c});
@@ -623,4 +646,4 @@ if (PIXEL_ID) {
     $$(".adesivo").forEach(function (a) { a.hidden = true; });
   });
 })();
-</script><script src="funil.js?v=2026-11-24" defer></script></body></html>
+</script><script src="funil.js?v=2026-12-02" defer></script></body></html>

@@ -20,6 +20,8 @@
     try { if (window.gtag) window.gtag("event", ga, d || {}); } catch (e) {}
     try { if (fb && window.fbq) window.fbq("track", fb, dfb || {}); } catch (e) {}
   }
+  /* 02/12/2026: dentro do Instagram/Facebook o toque no grupo chama o WhatsApp direto (abrirGrupo, na pagina) */
+  function noApp(a, ev) { if (a.getAttribute("data-rf") === "grupo" && window.abrirGrupo) window.abrirGrupo(a, ev); }
   function marcarEntrada(origem, canal) {
     st.entrou = agora(); gravar();
     if (canal === "grupo") medir("generate_lead", {lead_source: "grupo_whatsapp", grupo: "Achados", origem: origem, pagina: location.pathname}, "Lead", {content_name: "Achados", content_category: origem});
@@ -89,7 +91,7 @@
     var nao = el("button", "rf-nao", "Agora não"); nao.type = "button"; f.appendChild(nao);
     f.addEventListener("click", function (ev) {
       var a = ev.target.closest && ev.target.closest("a[data-rf]");
-      if (a) { ev.stopPropagation(); marcarEntrada("pos_clique", a.getAttribute("data-rf")); setTimeout(function () { fechar(false); }, 300); }
+      if (a) { ev.stopPropagation(); marcarEntrada("pos_clique", a.getAttribute("data-rf")); noApp(a, ev); setTimeout(function () { fechar(false); }, 300); }
     });
     x.addEventListener("click", function () { fechar(true); });
     nao.addEventListener("click", function () { fechar(true); });
@@ -133,7 +135,7 @@
     barra.appendChild(el("span", "", "📡 Ofertas no seu WhatsApp"));
     var a = link(href, "", ZAP + "Entrar", GRUPO ? "grupo" : "canal_whatsapp"); barra.appendChild(a);
     var x = el("button", "", "&times;"); x.type = "button"; x.setAttribute("aria-label", "Fechar"); barra.appendChild(x);
-    a.addEventListener("click", function (ev) { ev.stopPropagation(); marcarEntrada("barra", a.getAttribute("data-rf")); esconderBarra(); });
+    a.addEventListener("click", function (ev) { ev.stopPropagation(); marcarEntrada("barra", a.getAttribute("data-rf")); noApp(a, ev); esconderBarra(); });
     x.addEventListener("click", function () { st.barra = agora(); gravar(); esconderBarra(); medir("funil_barra_fechada", {}); });
     document.body.appendChild(barra);
   }
