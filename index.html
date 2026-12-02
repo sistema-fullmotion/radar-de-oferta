@@ -449,11 +449,12 @@ function abrirGrupo(a, ev) {
   var saiu = false;
   function viu() { if (document.visibilityState === "hidden") saiu = true; }
   document.addEventListener("visibilitychange", viu);
-  window.location.href = "whatsapp://chat/?code=" + m[1];
+  setTimeout(function () { try { window.dispatchEvent(new Event("pagehide")); } catch (e) {} }, 60);
+  setTimeout(function () { window.location.href = "whatsapp://chat/?code=" + m[1]; }, 350);
   setTimeout(function () {
     document.removeEventListener("visibilitychange", viu);
     if (!saiu && document.visibilityState === "visible") window.location.href = a.href;
-  }, 2500);
+  }, 2850);
   return "app";
 }
 (function () {
