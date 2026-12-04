@@ -248,9 +248,9 @@
  ],
  "respostas": [
   {
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "ao_pedido": "Campainha: Recebido (pedidos 15 e 18)",
-   "texto": "Recebido o sinal a6a5c75a977fb071 às 10:50 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
+   "texto": "Recebido o sinal 1f665048b0003f2b às 11:53 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
   },
   {
    "data": "2026-12-03",
@@ -646,6 +646,836 @@
      "id": "MLB23956850",
      "canal": "telegram",
      "hora": "07:25"
+    },
+    {
+     "id": "MLB25985345",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB29273652",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB79414824",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB41540844",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB61494544",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB22860306",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB31455940",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB18500850",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB44014157",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB19549328",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB73109157",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB19794389",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB16025886",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB44159187",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB64530618",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB25883584",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB47376412",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB77555364",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB28138708",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB80832921",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB55576724",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB50135442",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB49572985",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB59080243",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB3006873267",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLBU599121511",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB4232914111",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB80508559",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB4144613495",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB3400229679",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB18971070",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB23310493",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLBU3670833945",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB46056259",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB54470406",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB25985345",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB65606660",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB66397151",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB80633083",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB25985345",
+     "canal": "canal_whatsapp",
+     "hora": "08:35"
+    },
+    {
+     "id": "MLB31455940",
+     "canal": "canal_whatsapp",
+     "hora": "08:35"
+    },
+    {
+     "id": "MLB19549423",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB66705970",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB47629263",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB22992396",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB25985345",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB57068758",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB38696778",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB29273652",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB79414824",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB80580013",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB60132354",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB48886538",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB41851810",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB52112386",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB29183594",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB69635585",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB80127163",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB48831326",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB76756461",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB79159241",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLBU3507679191",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB5044170500",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB5968711972",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB72043079",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB3525763765",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB38358104",
+     "canal": "telegram",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB79751962",
+     "canal": "telegram",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLBU3549581342",
+     "canal": "telegram",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB5298029156",
+     "canal": "telegram",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB24028629",
+     "canal": "canal_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB990629441",
+     "canal": "canal_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB66128508",
+     "canal": "canal_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB23113041",
+     "canal": "canal_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB65758939",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLBU4840001294",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB27738933",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB65319818",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB34282270",
+     "canal": "grupo_whatsapp",
+     "hora": "09:00"
+    },
+    {
+     "id": "MLB73944448",
+     "canal": "telegram",
+     "hora": "09:25"
+    },
+    {
+     "id": "MLB16183556",
+     "canal": "telegram",
+     "hora": "09:25"
+    },
+    {
+     "id": "MLB80029465",
+     "canal": "telegram",
+     "hora": "09:25"
+    },
+    {
+     "id": "MLB51260786",
+     "canal": "telegram",
+     "hora": "09:25"
+    },
+    {
+     "id": "MLB63122309",
+     "canal": "canal_whatsapp",
+     "hora": "09:35"
+    },
+    {
+     "id": "MLB37781034",
+     "canal": "canal_whatsapp",
+     "hora": "09:35"
+    },
+    {
+     "id": "MLB37614479",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB19677289",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB58694777",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB23956850",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB74094993",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB41540844",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB37034004",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB80832921",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB66705970",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB57068758",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB24968784",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB56624835",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB80633083",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB52439523",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB80580013",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB6861012984",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB47814270",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB3006873267",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLBU3507679191",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB5677475590",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB3680355242",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB7589458214",
+     "canal": "telegram",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB47728518",
+     "canal": "telegram",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB75083898",
+     "canal": "telegram",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB66590806",
+     "canal": "telegram",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB34239135",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB43705182",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB44125665",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB53864807",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB79123213",
+     "canal": "canal_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB54067306",
+     "canal": "canal_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB62276281",
+     "canal": "canal_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB3400229679",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB80828416",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB29902763",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB64212276",
+     "canal": "grupo_whatsapp",
+     "hora": "10:00"
+    },
+    {
+     "id": "MLB54014512",
+     "canal": "telegram",
+     "hora": "10:25"
+    },
+    {
+     "id": "MLB26517160",
+     "canal": "telegram",
+     "hora": "10:25"
+    },
+    {
+     "id": "MLB44594424",
+     "canal": "telegram",
+     "hora": "10:25"
+    },
+    {
+     "id": "MLB39174059",
+     "canal": "telegram",
+     "hora": "10:25"
+    },
+    {
+     "id": "MLB21405809",
+     "canal": "canal_whatsapp",
+     "hora": "10:35"
+    },
+    {
+     "id": "MLB65754140",
+     "canal": "canal_whatsapp",
+     "hora": "10:35"
+    },
+    {
+     "id": "MLB65606660",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB56724643",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB47280146",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB19471356",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB47629263",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB37614479",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB23956850",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB38077665",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB14661562",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB18965612",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB37927719",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB79265363",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB24734354",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB29948624",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB5677475590",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB54514525",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLBU3675531552",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB80245753",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLBU4380991541",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLBU3891914013",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB79204218",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB75481309",
+     "canal": "telegram",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB61444447",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB62299527",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB62474536",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB63874111",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB66368287",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB48886906",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB3392296475",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB3673376894",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB3504338161",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB4100301555",
+     "canal": "canal_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLBU605239077",
+     "canal": "grupo_whatsapp",
+     "hora": "11:00"
+    },
+    {
+     "id": "MLB18965612",
+     "canal": "telegram",
+     "hora": "11:25"
+    },
+    {
+     "id": "MLB39402650",
+     "canal": "telegram",
+     "hora": "11:25"
+    },
+    {
+     "id": "MLB46360761",
+     "canal": "telegram",
+     "hora": "11:25"
+    },
+    {
+     "id": "MLB15305229",
+     "canal": "telegram",
+     "hora": "11:25"
+    },
+    {
+     "id": "MLB18965612",
+     "canal": "canal_whatsapp",
+     "hora": "11:35"
+    },
+    {
+     "id": "MLB39402650",
+     "canal": "canal_whatsapp",
+     "hora": "11:35"
     }
    ]
   },
@@ -15233,5 +16063,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-12-04T07:40"
+ "gerado": "2026-12-04T11:53"
 }
