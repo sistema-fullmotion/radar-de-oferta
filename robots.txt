@@ -29,3 +29,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://radardeofertabra.com.br/sitemap.xml
+Sitemap: https://radardeofertabra.com.br/sitemap-ofertas.xml

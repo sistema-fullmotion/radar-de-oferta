@@ -139,6 +139,7 @@ h2{font:900 clamp(28px,5.6vw,46px)/1.06 var(--tit);letter-spacing:-.015em;margin
 .card .q{position:absolute;right:8px;top:8px;font:800 12px var(--tit);background:var(--rosa);color:#fff;padding:5px 9px;border-radius:999px;transform:rotate(4deg)}
 .card .corpo{display:flex;flex-direction:column;gap:6px;padding:12px;flex:1}
 .card h3{font:600 14px/1.3 var(--corpo);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{text-decoration:underline}
 .card .preco{font:900 20px var(--tit);letter-spacing:-.01em}
 .card .preco .de{display:block;font:600 12.5px var(--corpo);color:var(--suave);text-decoration:line-through;letter-spacing:0}
 .card .medida{font:600 12px var(--corpo);color:var(--verde)}
@@ -532,7 +533,9 @@ function abrirGrupo(a, ev) {
     else if (o.q) f.appendChild(el("span", "q", "caiu " + o.q + "%"));
     c.appendChild(f);
     var b = el("div", "corpo");
-    b.appendChild(el("h3", "", o.t));
+    var h3 = el("h3", "");   // 06/12/2026: o titulo leva a pagina propria da oferta (o botao segue indo a loja)
+    if (o.u) { var lt = el("a", "", o.t); lt.href = raiz + o.u; h3.appendChild(lt); } else h3.textContent = o.t;
+    b.appendChild(h3);
     var pr = el("div", "preco");
     if (o.m) pr.appendChild(el("span", "de", reais(o.m)));
     pr.appendChild(document.createTextNode(reais(o.p)));
