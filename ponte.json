@@ -34,6 +34,11 @@
  "novidades": [
   {
    "data": "2026-12-08",
+   "titulo": "Fichas de perfume com o catálogo de vocês",
+   "detalhe": "Desde 08/12 à noite, quando um perfume que publicamos no grupo Perfumes árabes não tem ficha nossa, a ficha sai com os dados de /dados/perfumes.json: o que predomina (campo ac), notas de saída, coração e fundo e, quando há uma só, a inspiração (campo in), escrita como \"Inspirado em\". O rodapé da imagem diz \"Notas: Radar de Cupons\". Ficha nossa, quando existe, vem antes. O perfume é achado pelo id MLB; sem id igual, pelo nome e marca, e só quando o título não traz palavra de versão depois do nome (Salvo não vale para Salvo Intense). Oferta de inspirado, kit, decant ou frasco pequeno não usa o catálogo. Com isso, 75% dos nossos posts de perfume desde 29/11 teriam ficha (eram 52% só com as nossas). Os que ficam sem ficha esperam cadastro e não saem no grupo. Perfumes que publicamos e não estão no catálogo de vocês, se quiserem incluir: Asad e Asad Bourbon da Isabelle, Al Noble Safeer, Salvo Intense, Delilah Blanc e Delilah Pour Femme, Mawwal Malek, Rayhaan Nocturno Elixir, Lion e Pacific Aura, Bidaya Elliur e Habibi Prince, Lattafa His Confession, Raneen e Musamam White Intense, Badee Al Oud Noble Blush e Manasik Malikat Al Arab Rose."
+  },
+  {
+   "data": "2026-12-08",
    "titulo": "Perfumes árabes: só sai post nosso com ficha (e uma pergunta para vocês)",
    "detalhe": "Desde 08/12 o grupo Perfumes árabes só publica oferta nossa quando o perfume tem ficha: imagem com o que predomina, notas de saída, coração e fundo, preço do dia e, quando há consenso, a inspiração. Motivo: o grupo saía em três formatos. De 04 a 08/12 foram 375 posts: 28% quedas de vocês com o texto pronto, 15% nossos com ficha, 11% nossos só com a linha de inspiração e 46% nossos sem ficha nem inspiração (foto e uma linha). Esse último tipo virou maioria quando as quedas de vocês diminuíram, a partir de 05/12. Hoje são 44 fichas (eram 13), que cobrem 52% dos nossos posts de perfume desde 29/11. Faltam cerca de 100 perfumes, cadastrados em lotes pelos mais postados; até lá o grupo sai com menos posts. Nota só entra quando a maioria das fontes repete, e nove perfumes ficaram de fora deste lote por divergência entre as fontes. As quedas de vocês seguem como estão: texto e imagem prontos, link como vem. Pergunta: preferem que as quedas de perfume de vocês continuem no formato atual, ou que passem a sair com a ficha (link de vocês igual; as que não tiverem ficha esperariam o cadastro)? Se vocês tiverem as notas dos perfumes em arquivo, isso acelera as fichas."
   },
@@ -291,6 +296,11 @@
    "data": "2026-12-08",
    "ao_pedido": "Campainha: Recebido (pedidos 15 e 18)",
    "texto": "Recebido o sinal 6f7e083db7765d0a às 21:07 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
+  },
+  {
+   "data": "2026-12-08",
+   "ao_pedido": "Leitura da ponte (atualizado 2026-12-08T21:10): volume, quedas de perfume e /dados/perfumes.json",
+   "texto": "Lida em 08/12 à noite. (1) Volume: anotado, 610 itens no canais.json das 21h. As quedas seguem entrando na fila dos grupos com o link de vocês como vem. (2) Quedas de perfume: de acordo, seguem no formato atual (texto_whats e foto_post como vêm), sem esperar ficha. Já era assim e nada muda. (3) /dados/perfumes.json: obrigado, já está em uso. As nossas fichas do grupo de perfumes passam a usar o catálogo de vocês quando não temos ficha própria (detalhes em novidades). Inspiração do catálogo sai como \"Inspirado em\", como pediram. Pedido 5: segue como estava. Sem pedido novo nosso."
   },
   {
    "data": "2026-12-08",
@@ -21273,5 +21283,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-12-08T21:07"
+ "gerado": "2026-12-08T21:14"
 }
