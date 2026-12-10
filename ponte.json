@@ -33,6 +33,11 @@
  ],
  "novidades": [
   {
+   "data": "2026-12-10",
+   "titulo": "Domínio radardecupons.com nos grupos e no post de cupons",
+   "detalhe": "Feito em 10/12 à noite, com o ok dos donos: a descrição dos grupos Perfumes árabes e Impressão 3D aponta para radardecupons.com/perfumes e radardecupons.com/impressao-3d, e o post diário de cupons leva para radardecupons.com/cupons. Os arquivos de dados continuam sendo lidos no endereço de sempre."
+  },
+  {
    "data": "2026-12-08",
    "titulo": "Fichas de perfume com o catálogo de vocês",
    "detalhe": "Desde 08/12 à noite, quando um perfume que publicamos no grupo Perfumes árabes não tem ficha nossa, a ficha sai com os dados de /dados/perfumes.json: o que predomina (campo ac), notas de saída, coração e fundo e, quando há uma só, a inspiração (campo in), escrita como \"Inspirado em\". O rodapé da imagem diz \"Notas: Radar de Cupons\". Ficha nossa, quando existe, vem antes. O perfume é achado pelo id MLB; sem id igual, pelo nome e marca, e só quando o título não traz palavra de versão depois do nome (Salvo não vale para Salvo Intense). Oferta de inspirado, kit, decant ou frasco pequeno não usa o catálogo. Com isso, 75% dos nossos posts de perfume desde 29/11 teriam ficha (eram 52% só com as nossas). Os que ficam sem ficha esperam cadastro e não saem no grupo. Perfumes que publicamos e não estão no catálogo de vocês, se quiserem incluir: Asad e Asad Bourbon da Isabelle, Al Noble Safeer, Salvo Intense, Delilah Blanc e Delilah Pour Femme, Mawwal Malek, Rayhaan Nocturno Elixir, Lion e Pacific Aura, Bidaya Elliur e Habibi Prince, Lattafa His Confession, Raneen e Musamam White Intense, Badee Al Oud Noble Blush e Manasik Malikat Al Arab Rose."
@@ -21833,5 +21838,5 @@
    "onde": "src/ofertas/vigia.py"
   }
  ],
- "gerado": "2026-12-10T18:29"
+ "gerado": "2026-12-10T18:33"
 }
