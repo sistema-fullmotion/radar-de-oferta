@@ -1691,6 +1691,216 @@
      "id": "MLB45484545",
      "canal": "canal_whatsapp",
      "hora": "12:35"
+    },
+    {
+     "id": "MLB24588020",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB21336396",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB67288380",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB68727122",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB24544870",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB65132655",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB64900799",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB18914706",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB37393296",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB67932242",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB2057486291",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB15483321",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB65474822",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB30338570",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB24062832",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB63039745",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB53439727",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB67717776",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB65216754",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB3904721955",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB23546113",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB5229114990",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3938324453",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB22823525",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU4197421822",
+     "canal": "telegram",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3329720542",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB57468779",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB3968127423",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB6138946",
+     "canal": "canal_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3866456747",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU3966538013",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLBU4585320267",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB64644921",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB68834252",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB40958494",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB47081288",
+     "canal": "grupo_whatsapp",
+     "hora": "13:00"
+    },
+    {
+     "id": "MLB80552716",
+     "canal": "telegram",
+     "hora": "13:25"
+    },
+    {
+     "id": "MLB75832971",
+     "canal": "telegram",
+     "hora": "13:25"
+    },
+    {
+     "id": "MLB67293598",
+     "canal": "telegram",
+     "hora": "13:25"
+    },
+    {
+     "id": "MLB51282900",
+     "canal": "telegram",
+     "hora": "13:25"
+    },
+    {
+     "id": "MLB41304782",
+     "canal": "canal_whatsapp",
+     "hora": "13:35"
+    },
+    {
+     "id": "MLB24017300",
+     "canal": "canal_whatsapp",
+     "hora": "13:35"
     }
    ]
   },
@@ -20584,7 +20794,7 @@
    "recebe": "Todas as ofertas: Shopee, Mercado Livre da nossa seleção e as quedas do canais.json que vão aos grupos.",
    "teto_dia": 90,
    "membros": 21,
-   "posts_hoje": 5
+   "posts_hoje": 9
   },
   {
    "id": "imperdiveis",
@@ -20593,7 +20803,7 @@
    "recebe": "Quedas do canais.json marcadas com \"imperdiveis\" e, da nossa seleção, só queda de 25% ou mais medida pelo nosso histórico.",
    "teto_dia": 90,
    "membros": 6,
-   "posts_hoje": 30
+   "posts_hoje": 35
   },
   {
    "id": "baratinhos",
@@ -20602,7 +20812,7 @@
    "recebe": "Quedas do canais.json marcadas com \"baratinhos\" e, da nossa seleção, ofertas de até R$ 100 (Mercado Livre e Shopee).",
    "teto_dia": 90,
    "membros": 4,
-   "posts_hoje": 30
+   "posts_hoje": 35
   },
   {
    "id": "perfumes",
@@ -20611,7 +20821,7 @@
    "recebe": "Quedas do canais.json marcadas com \"perfumes\" e, da nossa seleção, perfumes árabes mais vendidos do Mercado Livre.",
    "teto_dia": 90,
    "membros": 5,
-   "posts_hoje": 30
+   "posts_hoje": 35
   },
   {
    "id": "impressao-3d",
@@ -20620,7 +20830,7 @@
    "recebe": "Quedas do canais.json marcadas com \"impressao-3d\" e, da nossa seleção, impressoras, filamentos e peças mais vendidos do Mercado Livre.",
    "teto_dia": 90,
    "membros": 4,
-   "posts_hoje": 30
+   "posts_hoje": 35
   },
   {
    "id": "casacozinha",
@@ -20629,7 +20839,7 @@
    "recebe": "Da nossa seleção: itens de casa, cozinha e eletroportáteis. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 4,
-   "posts_hoje": 10
+   "posts_hoje": 12
   },
   {
    "id": "tecnologia",
@@ -20638,7 +20848,7 @@
    "recebe": "Da nossa seleção: eletrônicos, celulares, informática e games. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 6,
-   "posts_hoje": 10
+   "posts_hoje": 12
   }
  ],
  "grupos_whatsapp_obs": "Todos só com a administração postando, pelo mesmo número, de hora em hora das 7h às 23h, até 5 por postagem e teto de 90 por dia em cada grupo (decisão do Fabrício em 29/11). Enquanto o canais.json estiver sem quedas, os grupos recebem só ofertas da nossa seleção (novidade de 29/11). Quando as quedas voltarem, entram com o link de vocês como vem, da maior nota de qualidade para a menor, e a mesma queda volta depois de 48 horas com a linha \"Ainda vale\" (pedido 22). O post de queda traz a segunda prova quando o canais.json traz (menor preço em 30 dias, % abaixo da 3ª loja) e a página de prova no fim.",
@@ -20723,9 +20933,9 @@
   }
  ],
  "grupos_whatsapp_numeros": {
-  "membros_lido_em": "2026-12-24T12:55",
+  "membros_lido_em": "2026-12-24T13:55",
   "posts_hoje_data": "2026-12-24",
   "obs": "membros = participantes do grupo na ultima leitura de hora em hora, contando os nossos numeros; posts_hoje = mensagens que o nosso robo enviou ao grupo no dia (horario de Brasilia) ate a geracao desta ponte, que sai 3 vezes por dia (7h40, 14h05 e 22h05) e quando a campainha toca."
  },
- "gerado": "2026-12-24T13:13"
+ "gerado": "2026-12-24T14:05"
 }
