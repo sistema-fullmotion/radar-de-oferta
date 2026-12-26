@@ -2531,6 +2531,191 @@
      "id": "MLB78808337",
      "canal": "canal_whatsapp",
      "hora": "19:35"
+    },
+    {
+     "id": "MLB47075382",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB15282428",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB23613699",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB63471672",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB9373592",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB28615694",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB24548024",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB19550210",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB38521978",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB28015278",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB43430613",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLBU3820665528",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLBU4553051296",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB56241313",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB46981343",
+     "canal": "grupo_whatsapp",
+     "hora": "20:00"
+    },
+    {
+     "id": "MLB46030300",
+     "canal": "telegram",
+     "hora": "20:25"
+    },
+    {
+     "id": "MLB1050912377",
+     "canal": "telegram",
+     "hora": "20:25"
+    },
+    {
+     "id": "MLB22144615",
+     "canal": "telegram",
+     "hora": "20:25"
+    },
+    {
+     "id": "MLB73124141",
+     "canal": "telegram",
+     "hora": "20:25"
+    },
+    {
+     "id": "MLB80308652",
+     "canal": "canal_whatsapp",
+     "hora": "20:35"
+    },
+    {
+     "id": "MLB15756107",
+     "canal": "canal_whatsapp",
+     "hora": "20:35"
+    },
+    {
+     "id": "MLB69228926",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB66128181",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB70066901",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLBU4136445745",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLBU4578818112",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB41084104",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB22476503",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB46012845",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB51189130",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB79123213",
+     "canal": "grupo_whatsapp",
+     "hora": "21:00"
+    },
+    {
+     "id": "MLB18458556",
+     "canal": "telegram",
+     "hora": "21:25"
+    },
+    {
+     "id": "MLB79445248",
+     "canal": "telegram",
+     "hora": "21:25"
+    },
+    {
+     "id": "MLB19875979",
+     "canal": "telegram",
+     "hora": "21:25"
+    },
+    {
+     "id": "MLB82514291",
+     "canal": "telegram",
+     "hora": "21:25"
+    },
+    {
+     "id": "MLB59030132",
+     "canal": "canal_whatsapp",
+     "hora": "21:35"
+    },
+    {
+     "id": "MLB47251046",
+     "canal": "canal_whatsapp",
+     "hora": "21:35"
     }
    ]
   },
@@ -21448,7 +21633,7 @@
    "recebe": "Quedas do canais.json marcadas com \"imperdiveis\" e, da nossa seleção, só queda de 25% ou mais medida pelo nosso histórico.",
    "teto_dia": 90,
    "membros": 6,
-   "posts_hoje": 65
+   "posts_hoje": 75
   },
   {
    "id": "baratinhos",
@@ -21457,7 +21642,7 @@
    "recebe": "Quedas do canais.json marcadas com \"baratinhos\" e, da nossa seleção, ofertas de até R$ 100 (Mercado Livre e Shopee).",
    "teto_dia": 90,
    "membros": 4,
-   "posts_hoje": 65
+   "posts_hoje": 75
   },
   {
    "id": "perfumes",
@@ -21466,7 +21651,7 @@
    "recebe": "Quedas do canais.json marcadas com \"perfumes\" e, da nossa seleção, perfumes árabes mais vendidos do Mercado Livre.",
    "teto_dia": 90,
    "membros": 6,
-   "posts_hoje": 65
+   "posts_hoje": 75
   },
   {
    "id": "impressao-3d",
@@ -21484,7 +21669,7 @@
    "recebe": "Da nossa seleção: itens de casa, cozinha e eletroportáteis. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 4,
-   "posts_hoje": 17
+   "posts_hoje": 19
   },
   {
    "id": "tecnologia",
@@ -21493,7 +21678,7 @@
    "recebe": "Da nossa seleção: eletrônicos, celulares, informática e games. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 6,
-   "posts_hoje": 17
+   "posts_hoje": 21
   }
  ],
  "grupos_whatsapp_obs": "Todos só com a administração postando, pelo mesmo número, de hora em hora das 7h às 23h, até 5 por postagem e teto de 90 por dia em cada grupo (decisão do Fabrício em 29/11). Enquanto o canais.json estiver sem quedas, os grupos recebem só ofertas da nossa seleção (novidade de 29/11). Quando as quedas voltarem, entram com o link de vocês como vem, da maior nota de qualidade para a menor, e a mesma queda volta depois de 48 horas com a linha \"Ainda vale\" (pedido 22). O post de queda traz a segunda prova quando o canais.json traz (menor preço em 30 dias, % abaixo da 3ª loja) e a página de prova no fim.",
@@ -21578,9 +21763,9 @@
   }
  ],
  "grupos_whatsapp_numeros": {
-  "membros_lido_em": "2026-12-25T19:55",
+  "membros_lido_em": "2026-12-25T21:55",
   "posts_hoje_data": "2026-12-25",
   "obs": "membros = participantes do grupo na ultima leitura de hora em hora, contando os nossos numeros; posts_hoje = mensagens que o nosso robo enviou ao grupo no dia (horario de Brasilia) ate a geracao desta ponte, que sai 3 vezes por dia (7h40, 14h05 e 22h05) e quando a campainha toca."
  },
- "gerado": "2026-12-25T20:10"
+ "gerado": "2026-12-25T22:05"
 }
