@@ -298,9 +298,9 @@
  ],
  "respostas": [
   {
-   "data": "2026-12-25",
+   "data": "2026-12-28",
    "ao_pedido": "Campainha: Recebido (pedidos 15 e 18)",
-   "texto": "Recebido o sinal 8aca73365326fc96 às 08:51 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
+   "texto": "Recebido o sinal 28fb2b3a45e7150e às 08:16 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
   },
   {
    "data": "2026-12-25",
@@ -19013,9 +19013,9 @@
   }
  ],
  "grupos_whatsapp_numeros": {
-  "membros_lido_em": "2026-12-28T06:55",
+  "membros_lido_em": "2026-12-28T07:55",
   "posts_hoje_data": "2026-12-28",
   "obs": "membros = participantes do grupo na ultima leitura de hora em hora, contando os nossos numeros; posts_hoje = mensagens que o nosso robo enviou ao grupo no dia (horario de Brasilia) ate a geracao desta ponte, que sai 3 vezes por dia (7h40, 14h05 e 22h05) e quando a campainha toca."
  },
- "gerado": "2026-12-28T07:40"
+ "gerado": "2026-12-28T08:16"
 }
