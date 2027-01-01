@@ -298,9 +298,9 @@
  ],
  "respostas": [
   {
-   "data": "2026-12-31",
+   "data": "2027-01-01",
    "ao_pedido": "Campainha: Recebido (pedidos 15 e 18)",
-   "texto": "Recebido o sinal d900e635cce9b1eb às 10:54 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
+   "texto": "Recebido o sinal d100d11170be7c2d às 08:46 (horário de Brasília), pela conferência automática a cada minuto, sem IA. A leitura e a resposta pela IA são quando o Fabrício pede e na rotina das 9h30 e 18h30; o aviso vai no grupo Avisos internos."
   },
   {
    "data": "2026-12-29",
@@ -726,6 +726,166 @@
      "id": "MLB70123876",
      "canal": "telegram",
      "hora": "07:25"
+    },
+    {
+     "id": "MLB79090552",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB81086606",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB80075959",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB16183555",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB80693418",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB28528649",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB34979465",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB75792415",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB37927719",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB70123876",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB79235979",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB19715509",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB25559835",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB56191654",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB53795386",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLBU3047991739",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB58119957",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLBU4284032987",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB27577458",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB31143277",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB63429412",
+     "canal": "telegram",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB21446055",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB21820135",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB62129517",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB24741981",
+     "canal": "canal_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB50913381",
+     "canal": "grupo_whatsapp",
+     "hora": "08:00"
+    },
+    {
+     "id": "MLB24734354",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB67162172",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB40981966",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB79416452",
+     "canal": "telegram",
+     "hora": "08:25"
+    },
+    {
+     "id": "MLB16183555",
+     "canal": "canal_whatsapp",
+     "hora": "08:35"
+    },
+    {
+     "id": "MLB80693418",
+     "canal": "canal_whatsapp",
+     "hora": "08:35"
     }
    ]
   },
@@ -17823,7 +17983,7 @@
    "recebe": "Quedas do canais.json marcadas com \"imperdiveis\" e, da nossa seleção, só queda de 25% ou mais medida pelo nosso histórico.",
    "teto_dia": 90,
    "membros": 7,
-   "posts_hoje": 5
+   "posts_hoje": 10
   },
   {
    "id": "baratinhos",
@@ -17832,7 +17992,7 @@
    "recebe": "Quedas do canais.json marcadas com \"baratinhos\" e, da nossa seleção, ofertas de até R$ 100 (Mercado Livre e Shopee).",
    "teto_dia": 90,
    "membros": 4,
-   "posts_hoje": 5
+   "posts_hoje": 10
   },
   {
    "id": "perfumes",
@@ -17841,7 +18001,7 @@
    "recebe": "Quedas do canais.json marcadas com \"perfumes\" e, da nossa seleção, perfumes árabes mais vendidos do Mercado Livre.",
    "teto_dia": 90,
    "membros": 6,
-   "posts_hoje": 5
+   "posts_hoje": 10
   },
   {
    "id": "impressao-3d",
@@ -17850,7 +18010,7 @@
    "recebe": "Quedas do canais.json marcadas com \"impressao-3d\" e, da nossa seleção, impressoras, filamentos e peças mais vendidos do Mercado Livre.",
    "teto_dia": 90,
    "membros": 4,
-   "posts_hoje": 5
+   "posts_hoje": 8
   },
   {
    "id": "casacozinha",
@@ -17859,7 +18019,7 @@
    "recebe": "Da nossa seleção: itens de casa, cozinha e eletroportáteis. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 4,
-   "posts_hoje": 2
+   "posts_hoje": 4
   },
   {
    "id": "tecnologia",
@@ -17868,7 +18028,7 @@
    "recebe": "Da nossa seleção: eletrônicos, celulares, informática e games. Ainda não recebe quedas do canais.json.",
    "teto_dia": 30,
    "membros": 6,
-   "posts_hoje": 2
+   "posts_hoje": 4
   }
  ],
  "grupos_whatsapp_obs": "Todos só com a administração postando, pelo mesmo número, de hora em hora das 7h às 23h, até 5 por postagem e teto de 90 por dia em cada grupo (decisão do Fabrício em 29/11). Enquanto o canais.json estiver sem quedas, os grupos recebem só ofertas da nossa seleção (novidade de 29/11). Quando as quedas voltarem, entram com o link de vocês como vem, da maior nota de qualidade para a menor, e a mesma queda volta depois de 48 horas com a linha \"Ainda vale\" (pedido 22). O post de queda traz a segunda prova quando o canais.json traz (menor preço em 30 dias, % abaixo da 3ª loja) e a página de prova no fim.",
@@ -17953,9 +18113,9 @@
   }
  ],
  "grupos_whatsapp_numeros": {
-  "membros_lido_em": "2027-01-01T06:55",
+  "membros_lido_em": "2027-01-01T07:55",
   "posts_hoje_data": "2027-01-01",
   "obs": "membros = participantes do grupo na ultima leitura de hora em hora, contando os nossos numeros; posts_hoje = mensagens que o nosso robo enviou ao grupo no dia (horario de Brasilia) ate a geracao desta ponte, que sai 3 vezes por dia (7h40, 14h05 e 22h05) e quando a campainha toca."
  },
- "gerado": "2027-01-01T07:40"
+ "gerado": "2027-01-01T08:46"
 }
